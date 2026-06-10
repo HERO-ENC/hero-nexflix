@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hero Nexflix - 현재 상영작</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar__logo">HERO<span>NEXFLIX</span></div>
+    <nav class="navbar__menu">
+      <a href="#" class="active">홈</a>
+      <a href="#">영화</a>
+      <a href="#">신규</a>
+      <a href="#">내가 찜한 콘텐츠</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <h1 class="hero__title" id="hero-title">로딩 중...</h1>
+      <p class="hero__overview" id="hero-overview"></p>
+      <div class="hero__buttons">
+        <button class="btn btn--play">▶ 재생</button>
+        <button class="btn btn--info">ⓘ 상세 정보</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="content">
+    <section class="row">
+      <h2 class="row__title">🎬 현재 상영 중</h2>
+      <div class="row__posters" id="movie-list">
+        <div class="loading">영화를 불러오는 중...</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Powered by <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">TMDB API</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
